@@ -1,4 +1,4 @@
-# SoundScope screw-clamp bench frame
+# Banshee adjustable bench frame
 
 The upright carries one ELP stereo camera, four AITRIP INMP441 microphone breakouts and two ACEIRMC VL53L5CX range breakouts. Two electronics boards ride lengthwise on the base. All fasteners, feet and wedges print with the frame. Only the electronics, connector pins and cables are additional.
 
@@ -20,7 +20,7 @@ Plug the wires in before fully tightening. Route connector housings around the o
 
 ## Dimensions and setup
 
-The camera band uses ELP's published 80 × 16.5 mm board outline. The controller saddles use the Tang Nano's 70 × 26 mm outline and Espressif's 62.74 × 25.4 mm reference outline as starting points. Exact connector heights and component placements on the delivered third-party boards remain unverified. In the front view, microphone target centers are 94 mm apart horizontally and 60 mm vertically. In a new mount calibration, account for the actual location of each sound inlet. The original carrier_v3 software profile assumes the older ring and camera placement.
+The camera band uses ELP's published 80 × 16.5 mm board outline. The controller saddles use the Tang Nano's 70 × 26 mm outline and Espressif's 62.74 × 25.4 mm reference outline as starting points. Exact connector heights and component placements on the delivered third-party boards remain unverified. In the front view, microphone target centers are 94 mm apart horizontally and 60 mm vertically. In a new mount calibration, account for the actual location of each sound inlet. Use [the Banshee geometry profile](../hardware/bench.json) when predicting a delay. The printed frame was reused from the earlier DIY design. The board drawing for the HiLetgo N16R8 variant lists 57 × 28 mm, so inspect accessible clamp edges and cable clearance on that board before tightening. The original SoundScope carrier_v3 profile described a different ring and camera.
 
 [ELP camera](https://www.elpcctv.com/elp-13mp-960p-usb20-dual-lens-usb-camera-module-synchronized-stereo-camera-for-3d-depth-detection-p-126.html) · [Sipeed drawing](https://dl.sipeed.com/TANG/Nano%209K/1_Specification/Sipeed_Tang_nano_9K_Datasheet_ENV1.0.pdf) · [Espressif reference](https://dl.espressif.com/dl/DXF_ESP32-S3-DevKitC-1_V1_20210312CB.pdf)
 

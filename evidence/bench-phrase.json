@@ -1,0 +1,59 @@
+{
+  "source": "examples/bench-phrase.wav",
+  "channel": 0,
+  "duration_s": 2.325,
+  "transcript": "the microfilm is on the left",
+  "sound_windows": [
+    {
+      "start_ms": 0,
+      "candidates": [
+        {
+          "label": "Speech",
+          "score": 0.9844
+        },
+        {
+          "label": "Speech synthesizer",
+          "score": 0.1484
+        },
+        {
+          "label": "Narration, monologue",
+          "score": 0.0156
+        }
+      ]
+    },
+    {
+      "start_ms": 975,
+      "candidates": [
+        {
+          "label": "Speech",
+          "score": 0.9844
+        },
+        {
+          "label": "Speech synthesizer",
+          "score": 0.0586
+        },
+        {
+          "label": "Narration, monologue",
+          "score": 0.0078
+        }
+      ]
+    },
+    {
+      "start_ms": 1950,
+      "candidates": [
+        {
+          "label": "Silence",
+          "score": 0.8008
+        },
+        {
+          "label": "Sound effect",
+          "score": 0.0078
+        },
+        {
+          "label": "Music",
+          "score": 0.0039
+        }
+      ]
+    }
+  ]
+}
