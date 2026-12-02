@@ -1,0 +1,15 @@
+{
+  "profile_id": "bench-cad-v1",
+  "basis": "Nominal CAD, uncalibrated. View from the room facing the lenses; +x viewer right, +y up, +z into the room.",
+  "origin": "midpoint of stereo PCB outline on its front plane",
+  "unit": "mm",
+  "microphone_order": ["A", "B", "C", "D"],
+  "microphone_inlets_mm": [[-47,32,0],[47,32,0],[-47,-28,0],[47,-28,0]],
+  "tof_window_centers_mm": {"0":[-18,32,0],"1":[18,32,0]},
+  "camera_outline_mm": [80,16.5],
+  "physical_mic_depths_measured": false,
+  "left_camera_from_plate": null,
+  "rectified_projection_matrices": null,
+  "left_camera_from_tof": [null,null],
+  "robot_base_from_left_camera": null
+}
