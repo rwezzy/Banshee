@@ -4,6 +4,8 @@ Banshee is a desk instrument that listens in four places at once. Its engineerin
 
 **Start here in Kiro:** open this repository's root, then open the [instrument spec and first task](.kiro/specs/instrument/tasks.md). The foundation includes a runnable array replay, local sound recognition and transcription, the printable frame, hardware and data contracts, and bench acceptance procedures. Firmware, live hardware integration and real-world measurements are Kiro/operator milestones.
 
+**Kiroween camera choice.** Use the Orbbec Gemini 2 for live color and depth once verified on the bench. The ELP stereo module is the budget build. Kiro owns the [camera adapter and its acceptance test](.kiro/specs/instrument/tasks.md#demo-camera-adapter).
+
 ## Try the reference on your laptop
 
 Use 64-bit Python 3.11 or 3.12. In PowerShell:
